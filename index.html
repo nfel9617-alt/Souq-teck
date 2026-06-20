@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SouqTeck | منصة استعد للتأهيل المهني</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* الإعدادات الأساسية والخطوط */
+        body { font-family: 'Cairo', sans-serif; background-color: #f8fafc; overflow-x: hidden; scroll-behavior: smooth;}
+        
+        /* الألوان المؤسساتية للمنصة */
+        .bg-primary-dark { background-color: #0f172a; } 
+        .text-accent { color: #f59e0b; } 
+        .bg-accent { background-color: #f59e0b; }
+        .bg-accent-hover:hover { background-color: #d97706; }
+        .bg-violet-custom { background-color: #4c1d95; }
+
+        /* حركات التمرير (Scroll Animations) */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .delay-100 { transition-delay: 100ms; }
+
+        /* تأثيرات البطاقات الجذابة */
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(76, 29, 149, 0.15);
+            border-color: #c4b5fd;
+        }
+        
+        /* حركة النبض للأزرار الرئيسية */
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+        .btn-pulse:hover { animation: pulse-soft 1.5s infinite; }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <header class="bg-white/90 backdrop-blur-lg sticky top-0 z-50 border-b border-slate-200 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-3xl font-black text-slate-900 tracking-tight">Souq<span class="text-accent">Teck</span></span>
+                <span class="text-[10px] bg-violet-100 text-violet-800 px-2 py-0.5 rounded font-bold">استعد</span>
+            </div>
+            <nav class="hidden md:flex gap-8 font-bold text-sm text-slate-600">
+                <a href="#section-display" class="hover:text-violet-700 transition">الدورات والمشاريع</a>
+                <a href="#section-interact" class="hover:text-violet-700 transition">انضم كمدرب</a>
+                <a href="#section-info" class="hover:text-violet-700 transition">عن المنصة</a>
+            </nav>
+            <a href="#section-display" class="bg-primary-dark text-white text-xs px-6 py-2.5 rounded-lg font-bold hover:bg-slate-800 transition shadow-md">تصفح الدورات</a>
+        </div>
+    </header>
+
+    <section class="bg-primary-dark text-white py-28 px-6 text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-violet-500 via-transparent to-transparent"></div>
+        <div class="max-w-4xl mx-auto relative z-10 reveal active">
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">
+                سوقك الرقمي لتطوير المهارات<br> وبناء <span class="text-accent">مشاريع حقيقية</span>
+            </h1>
+            <p class="text-slate-300 mb-10 max-w-2xl mx-auto text-lg leading-relaxed">
+                لا نبيع دروساً مسجلة، بل نوفر لك "محيط عمل محاكى". ادرس تحت إشراف خبراء معتمدين، وثّق أعمالك في معرض المشاريع، واحصل على شهادة تثبت جاهزيتك لسوق العمل.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#section-display" class="bg-accent bg-accent-hover text-white text-sm font-bold px-8 py-4 rounded-xl transition btn-pulse shadow-lg shadow-orange-500/30">ابدأ التعلم الآن</a>
+                <a href="#section-interact" class="bg-white/10 border border-white/20 text-white text-sm font-bold px-8 py-4 rounded-xl hover:bg-white/20 transition">انضم إلينا كمدرب</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="section-display" class="py-20 scroll-mt-16 bg-slate-50">
+        
+        <section class="container mx-auto px-6 mb-24">
+            <div class="reveal">
+                <h2 class="text-2xl font-black text-slate-900 mb-2 flex items-center gap-3">
+                    <span class="w-2 h-8 bg-violet-custom rounded-full"></span> الدورات التدريبية المتاحة
+                </h2>
+                <p class="text-sm text-slate-500 mb-8 font-semibold">اختر دورتك، ادفع بأمان، وتلقى رابط الانضمام فوراً عبر بريدك الإلكتروني.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 card-hover reveal flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-5">
+                            <img src="https://ui-avatars.com/api/?name=J+A&background=f59e0b&color=fff&bold=true" alt="Avatar" class="w-12 h-12 rounded-xl">
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-900">الأستاذ: جمال بن علي</h4>
+                                <p class="text-[11px] text-slate-500">الولاية: الجزائر العاصمة</p>
+                            </div>
+                        </div>
+                        <h3 class="font-black text-slate-800 text-xl mb-3 leading-snug">تصميم واجهات المستخدم (UI/UX)</h3>
+                        <p class="text-xs text-slate-600 mb-4 font-semibold">مدة التأطير: <span class="text-violet-700 font-bold">4 أسابيع</span></p>
+                        <div class="bg-slate-50 p-4 rounded-xl mb-6 flex justify-between items-center border border-slate-100">
+                            <span class="text-xs font-bold text-slate-500">مستحقات التأطير:</span>
+                            <span class="font-black text-xl text-slate-900">12,000 د.ج</span>
+                        </div>
+                    </div>
+                    <button onclick="openPaymentModal('تصميم واجهات المستخدم - جمال بن علي')" class="w-full bg-primary-dark text-white text-sm font-bold py-3.5 px-4 rounded-xl hover:bg-slate-800 transition shadow-md">التسجيل في الدورة</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mx-auto px-6 border-t border-slate-200 pt-16">
+            <div class="reveal">
+                <h2 class="text-2xl font-black text-slate-900 mb-2 flex items-center gap-3">
+                    <span class="w-2 h-8 bg-accent rounded-full"></span> معرض مشاريع الطلاب
+                </h2>
+                <p class="text-sm text-slate-500 mb-8 font-semibold">دليل الكفاءة الذي نجهزه للشركات لتوظيف خريجي المنصة.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden card-hover reveal delay-100">
+                    <div class="h-44 bg-slate-100 relative flex items-center justify-center border-b border-slate-200 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                        <div class="absolute inset-0 bg-slate-900/40"></div>
+                        <span class="relative text-white text-sm font-bold bg-black/50 px-4 py-1.5 rounded-full backdrop-blur-sm">معاينة المشروع</span>
+                    </div>
+                    <div class="p-6 text-sm text-slate-700 space-y-2">
+                        <p><span class="font-bold text-slate-900">الطالب:</span> رياض منصوري</p>
+                        <p><span class="font-bold text-slate-900">المؤطر:</span> جمال بن علي</p>
+                        <p><span class="font-bold text-slate-900">التخصص:</span> تطوير واجهات الويب</p>
+                        <div class="pt-4">
+                            <a href="#" class="inline-block w-full text-center bg-slate-50 border border-slate-200 text-slate-700 px-4 py-2.5 rounded-xl font-bold hover:border-violet-500 hover:text-violet-700 transition">تصفح العمل (GitHub)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="section-interact" class="py-24 scroll-mt-16 bg-white border-y border-slate-200">
+        <div class="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            <div class="bg-white border border-slate-200 p-8 rounded-3xl shadow-xl shadow-slate-100 reveal relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-full h-1.5 bg-violet-custom"></div>
+                <div class="mb-8">
+                    <h3 class="text-2xl font-black text-slate-900 mb-2">انضم كمدرب / مؤطر</h3>
+                    <p class="text-sm text-slate-500 font-semibold leading-relaxed">حوّل خبرتك إلى مصدر دخل. أدرج دورتك وتولى تأطير الطلاب. (المنصة تضمن حقوقك المالية بنسبة 75%).</p>
+                </div>
+                
+                <form id="instructor-form" class="space-y-4 text-sm font-semibold">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">الاسم واللقب</label>
+                            <input type="text" id="inst-name" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">رقم الهاتف</label>
+                            <input type="tel" id="inst-phone" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-xs text-slate-600 mb-1.5">اسم الدورة المقترحة (التي ترغب بتدريسها)</label>
+                        <input type="text" id="inst-course" required placeholder="مثال: تطوير تطبيقات الويب أو تصميم الجرافيك..." class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white">
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">ولاية الإقامة</label>
+                            <input type="text" id="inst-wilaya" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">رابط مجموعة التدريس (يبقى سرياً)</label>
+                            <input type="url" id="inst-link" placeholder="Telegram / Zoom" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-600 mb-1.5">المؤهلات وخبرات العمل</label>
+                        <textarea id="inst-qual" rows="2" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white"></textarea>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">مدة الدورة</label>
+                            <input type="text" id="inst-duration" placeholder="مثال: 4 أسابيع" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">سعر الدورة (د.ج)</label>
+                            <input type="number" id="inst-price" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-600 mb-1.5">حساب البريد الجاري (CCP لاستلاف الأرباح)</label>
+                        <input type="text" id="inst-ccp" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none transition bg-slate-50 focus:bg-white font-mono text-left" dir="ltr" placeholder="0000000000 / 00">
+                    </div>
+                    
+                    <div class="pt-2">
+                        <button type="submit" id="btn-inst" class="w-full bg-violet-custom text-white font-black text-base py-4 rounded-xl hover:bg-violet-800 transition shadow-lg shadow-violet-200">إرسال طلب الانضمام للمراجعة</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="bg-white border border-slate-200 p-8 rounded-3xl shadow-xl shadow-slate-100 reveal delay-100 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-full h-1.5 bg-accent"></div>
+                <div class="mb-8">
+                    <h3 class="text-2xl font-black text-slate-900 mb-2">إيداع مشروع التخرج</h3>
+                    <p class="text-sm text-slate-500 font-semibold leading-relaxed">للحصول على شهادة المنصة المعتمدة، يجب رفع مشروعك النهائي ليصادق عليه الأستاذ المؤطر.</p>
+                </div>
+                
+                <form id="project-form" class="space-y-4 text-sm font-semibold">
+                    <div>
+                        <label class="block text-xs text-slate-600 mb-1.5">الاسم واللقب (للطالب)</label>
+                        <input type="text" id="proj-student" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-accent outline-none transition bg-slate-50 focus:bg-white">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">اسم الأستاذ المؤطر</label>
+                            <input type="text" id="proj-inst" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-accent outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-600 mb-1.5">مجال التخصص</label>
+                            <input type="text" id="proj-spec" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-accent outline-none transition bg-slate-50 focus:bg-white">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-600 mb-1.5">رابط المشروع (GitHub, Vercel, Figma...)</label>
+                        <input type="url" id="proj-link" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-accent outline-none transition bg-slate-50 focus:bg-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-slate-600 mb-1.5">رابط المعاينة المرئية (صورة أو فيديو يوتيوب)</label>
+                        <input type="url" id="proj-media" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-accent outline-none transition bg-slate-50 focus:bg-white">
+                    </div>
+                    
+                    <div class="pt-2">
+                        <button type="submit" id="btn-proj" class="w-full bg-slate-900 text-white font-black text-base py-4 rounded-xl hover:bg-slate-800 transition shadow-lg mt-2">إيداع المشروع للمصادقة</button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <footer id="section-info" class="bg-primary-dark text-white py-16 px-6 border-t-[6px] border-violet-custom">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 mb-12">
+            <div class="reveal">
+                <h3 class="text-2xl font-black text-white mb-6 flex items-center gap-3">
+                    <span class="w-1.5 h-6 bg-accent rounded-full"></span> رؤية المنصة (للمستثمرين)
+                </h3>
+                <p class="text-slate-400 text-sm leading-relaxed font-semibold">
+                    SouqTeck ليس مجرد موقع تعليمي، بل هو نظام بيئي (Ecosystem) متكامل يحل مشكلة البطالة عبر ربط المهارات بسوق العمل. نحن نضمن جودة المخرجات عبر إلزام الطلاب بإنشاء مشاريع حقيقية تحت إشراف مباشر، ونوفر حماية مالية تامة لجميع الأطراف لضمان بيئة موثوقة ومستدامة.
+                </p>
+            </div>
+            <div class="reveal delay-100">
+                <h3 class="text-2xl font-black text-white mb-6 flex items-center gap-3">
+                    <span class="w-1.5 h-6 bg-violet-500 rounded-full"></span> الشروط والضمانات
+                </h3>
+                <ul class="space-y-4 text-sm text-slate-400 font-semibold list-none">
+                    <li class="flex gap-3 items-start"><span class="text-accent mt-1 text-lg">▪</span><span><strong class="text-white">التقسيم المالي الآمن:</strong> يقتطع المسير 25% فقط لتكاليف التشغيل والتسويق، ويستلم المؤطر 75% من العوائد.</span></li>
+                    <li class="flex gap-3 items-start"><span class="text-accent mt-1 text-lg">▪</span><span><strong class="text-white">حماية المدفوعات:</strong> الدفع يتم حصرياً عبر الحساب الرسمي للمنصة لحماية حقوق الطالب والمؤطر من الاحتيال.</span></li>
+                    <li class="flex gap-3 items-start"><span class="text-accent mt-1 text-lg">▪</span><span><strong class="text-white">الاعتماد:</strong> إصدار الشهادة مشروط بمصادقة الأستاذ على مخرجات المشروع النهائي للطالب.</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center text-sm text-slate-500 font-bold pt-8 border-t border-slate-800">
+            &copy; 2026 جميع الحقوق محفوظة لمنصة SouqTeck. بُرمجت باحترافية.
+        </div>
+    </footer>
+
+    <div id="paymentModal" class="fixed inset-0 bg-slate-900/70 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 transition-opacity duration-300 opacity-0">
+        <div class="bg-white rounded-[2rem] max-w-md w-full p-8 relative shadow-2xl transform scale-95 transition-transform duration-300" id="modalContent">
+            <button onclick="closePaymentModal()" class="absolute top-5 left-5 text-slate-400 hover:text-slate-900 text-3xl leading-none transition">&times;</button>
+            <h3 class="text-xl font-black text-slate-900 mb-6 text-center">أكد تسجيلك بالدفع</h3>
+            
+            <div class="bg-violet-50 p-5 rounded-2xl mb-6 border border-violet-100 shadow-inner">
+                <p class="text-xs text-violet-600 mb-1.5 font-bold text-center">قم بتحويل المبلغ إلى حساب المنصة (CCP):</p>
+                <p class="font-mono font-black text-2xl text-violet-900 text-center tracking-widest">0023456789 <span class="text-violet-300 font-normal">|</span> 45</p>
+            </div>
+
+            <form id="payment-form" class="space-y-4 text-sm font-semibold">
+                <div>
+                    <input type="text" id="pay-name" placeholder="اسمك ولقبك الكامل" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none bg-slate-50 focus:bg-white transition">
+                </div>
+                <div>
+                    <input type="tel" id="pay-phone" placeholder="رقم الهاتف الفعال" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none bg-slate-50 focus:bg-white transition">
+                </div>
+                <div>
+                    <input type="email" id="pay-email" placeholder="البريد الإلكتروني (هام جداً لتلقي الدورة)" required class="w-full border border-slate-300 rounded-xl p-3.5 focus:border-violet-500 outline-none bg-slate-50 focus:bg-white transition">
+                </div>
+                <div>
+                    <input type="text" id="pay-course" readonly required class="w-full border border-slate-200 rounded-xl p-3.5 bg-slate-100 text-slate-500 outline-none cursor-not-allowed">
+                </div>
+                
+                <div class="pt-2">
+                    <label class="block text-xs font-bold text-slate-700 mb-2">إرفاق وصل الدفع (صورة أو PDF - الحد الأقصى 3MB):</label>
+                    <input type="file" id="pay-file" accept=".jpg,.jpeg,.png,.pdf" required class="w-full border border-slate-300 p-2.5 rounded-xl bg-slate-50 outline-none file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-violet-100 file:text-violet-700 hover:file:bg-violet-200 transition">
+                </div>
+                
+                <button type="submit" id="btn-pay" class="w-full bg-accent text-white font-black text-base py-4 rounded-xl hover:bg-orange-600 transition shadow-lg shadow-orange-500/30 mt-6">تأكيد ورفع الوصل للإدارة</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // الرابط النهائي والآمن لـ Google Apps Script الذي أرسلته
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz9OSH5itlkriJr-xKkQigIwai5wPtSrHfn3iavL-8XwP0EwGvh9lA_prpvuhLOXpyb5g/exec';
+
+        // --- إدارة النافذة المنبثقة (Modal) ---
+        const modal = document.getElementById('paymentModal');
+        const modalContent = document.getElementById('modalContent');
+
+        function openPaymentModal(courseName) { 
+            document.getElementById('pay-course').value = courseName;
+            modal.classList.remove('hidden');
+            setTimeout(() => { 
+                modal.classList.remove('opacity-0'); 
+                modalContent.classList.remove('scale-95'); 
+            }, 10);
+        }
+        
+        function closePaymentModal() { 
+            modal.classList.add('opacity-0'); 
+            modalContent.classList.add('scale-95');
+            setTimeout(() => { 
+                modal.classList.add('hidden'); 
+                document.getElementById('payment-form').reset(); 
+            }, 300);
+        }
+
+        // --- 1. إرسال استمارة المؤطر بأمان (مع إضافة خانة اسم الدورة برمجياً) ---
+        document.getElementById('instructor-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.getElementById('btn-inst'); 
+            const originalText = btn.innerText;
+            btn.innerText = 'جاري إرسال البيانات وتشفيرها...'; 
+            btn.disabled = true; 
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+
+            const data = {
+                action: "instructor_registration",
+                name: document.getElementById('inst-name').value,
+                course_name: document.getElementById('inst-course').value, // تم إضافة ربط حقل الدورة الجديدة هنا بدقة
+                phone: document.getElementById('inst-phone').value,
+                wilaya: document.getElementById('inst-wilaya').value,
+                group_link: document.getElementById('inst-link').value,
+                qualifications: document.getElementById('inst-qual').value,
+                duration: document.getElementById('inst-duration').value,
+                price: document.getElementById('inst-price').value,
+                ccp: document.getElementById('inst-ccp').value
+            };
+
+            try {
+                await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(data) });
+                alert('أهلاً بك في فريق SouqTeck! تم رفع بياناتك بنجاح وسنتواصل معك بعد المراجعة.'); 
+                e.target.reset();
+            } catch (err) { 
+                alert('عذراً، حدث خطأ في الاتصال بالخادم. يرجى المحاولة لاحقاً.'); 
+                console.error(err);
+            } finally { 
+                btn.innerText = originalText; 
+                btn.disabled = false; 
+                btn.classList.remove('opacity-75', 'cursor-not-allowed'); 
+            }
+        });
+
+        // --- 2. إرسال استمارة المشروع للمكتبة ---
+        document.getElementById('project-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.getElementById('btn-proj'); 
+            const originalText = btn.innerText;
+            btn.innerText = 'جاري إيداع المشروع...'; 
+            btn.disabled = true; 
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+
+            const data = {
+                action: "project_submission",
+                student_name: document.getElementById('proj-student').value,
+                instructor_name: document.getElementById('proj-inst').value,
+                specialty: document.getElementById('proj-spec').value,
+                project_link: document.getElementById('proj-link').value,
+                media_link: document.getElementById('proj-media').value
+            };
+
+            try {
+                await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(data) });
+                alert('تهانينا! تم إيداع مشروعك بنجاح وهو الآن بانتظار مصادقة المؤطر.'); 
+                e.target.reset();
+            } catch (err) { 
+                alert('عذراً، حدث خطأ في الاتصال بالخادم.'); 
+            } finally { 
+                btn.innerText = originalText; 
+                btn.disabled = false; 
+                btn.classList.remove('opacity-75', 'cursor-not-allowed'); 
+            }
+        });
+
+        // --- 3. إرسال استمارة الدفع (معالجة الملفات Base64) ---
+        document.getElementById('payment-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.getElementById('btn-pay');
+            const file = document.getElementById('pay-file').files[0];
+
+            // حماية الجبهة الأمامية: منع الملفات الضخمة
+            if (file.size > 3 * 1024 * 1024) { 
+                alert("تنبيه: حجم الملف يتجاوز 3 ميغابايت. يرجى ضغط الصورة أو اختيار ملف أصغر لضمان سرعة الرفع."); 
+                return; 
+            }
+            
+            const originalText = btn.innerText;
+            btn.innerText = 'جاري معالجة ورفع الوصل (قد يستغرق بضع ثوانٍ)...'; 
+            btn.disabled = true; 
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+
+            const reader = new FileReader();
+            reader.onload = async function(event) {
+                const base64Data = event.target.result.split(',')[1];
+                const data = {
+                    action: "payment_submission",
+                    studentName: document.getElementById('pay-name').value,
+                    studentPhone: document.getElementById('pay-phone').value,
+                    studentEmail: document.getElementById('pay-email').value,
+                    courseName: document.getElementById('pay-course').value,
+                    fileName: file.name,
+                    mimeType: file.type,
+                    fileBase64: base64Data
+                };
+
+                try {
+                    await fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify(data) });
+                    alert('تم استلام الوصل بنجاح! سيقوم النظام الآلي بإرسال رابط الدورة إلى بريدك الإلكتروني فور تأكيد الإدارة للدفع.');
+                    closePaymentModal();
+                } catch (err) { 
+                    alert('عذراً، حدث خطأ أثناء رفع الوصل. تأكد من اتصالك بالإنترنت.'); 
+                    console.error(err);
+                } finally { 
+                    btn.innerText = originalText; 
+                    btn.disabled = false; 
+                    btn.classList.remove('opacity-75', 'cursor-not-allowed'); 
+                }
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // --- 4. حركات الظهور عند التمرير الجذابة (Scroll Reveal) ---
+        function reveal() {
+            const reveals = document.querySelectorAll(".reveal");
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 80) { 
+                    reveals[i].classList.add("active"); 
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal); 
+        // تشغيل الدالة مرة واحدة عند التحميل لتظهر العناصر المرئية فوراً
+        reveal(); 
+    </script>
+</body>
+</html>
